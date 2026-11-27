@@ -1,0 +1,47 @@
+[
+  {
+    "device": "TT-10",
+    "supplier": "dealer-one",
+    "kind": "turntable",
+    "ports": [
+      "MM"
+    ],
+    "setupMinutes": 20,
+    "from": "2027-03-03T09:30:00Z",
+    "until": "2027-03-03T13:00:00Z"
+  },
+  {
+    "device": "TT-11",
+    "supplier": "dealer-one",
+    "kind": "turntable",
+    "ports": [
+      "MC"
+    ],
+    "setupMinutes": 15,
+    "from": "2027-03-03T09:30:00Z",
+    "until": "2027-03-03T13:00:00Z"
+  },
+  {
+    "device": "TT-12",
+    "supplier": "dealer-two",
+    "kind": "turntable",
+    "ports": [
+      "MM"
+    ],
+    "setupMinutes": 10,
+    "from": "2027-03-03T10:30:00Z",
+    "until": "2027-03-03T12:30:00Z"
+  },
+  {
+    "device": "AMP-1",
+    "supplier": "dealer-one",
+    "kind": "amplifier",
+    "ports": [
+      "MM",
+      "line"
+    ],
+    "setupMinutes": 10,
+    "from": "2027-03-03T09:30:00Z",
+    "until": "2027-03-03T13:00:00Z"
+  }
+]

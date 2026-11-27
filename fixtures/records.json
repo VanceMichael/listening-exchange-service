@@ -1,0 +1,26 @@
+[
+  {
+    "edition": "V10",
+    "title": "走在雨里",
+    "licensor": "label-one",
+    "venue": "hall-a",
+    "from": "2027-03-03T09:50:00Z",
+    "until": "2027-03-03T12:30:00Z"
+  },
+  {
+    "edition": "V10",
+    "title": "走在雨里",
+    "licensor": "label-one",
+    "venue": "hall-b",
+    "from": "2027-03-03T09:50:00Z",
+    "until": "2027-03-03T12:30:00Z"
+  },
+  {
+    "edition": "V11",
+    "title": "走在雨里",
+    "licensor": "label-two",
+    "venue": "hall-b",
+    "from": "2027-03-03T10:30:00Z",
+    "until": "2027-03-03T13:00:00Z"
+  }
+]

@@ -1,0 +1,32 @@
+[
+  {
+    "reservation": "BR-1",
+    "pair": "DUO-1",
+    "visitor": "visitor-a",
+    "standard": 1,
+    "assist": 1,
+    "minTransferMinutes": 8,
+    "maxTransferMinutes": 14,
+    "submittedAt": "2027-03-03T08:02:00Z"
+  },
+  {
+    "reservation": "BR-2",
+    "pair": "DUO-1",
+    "visitor": "visitor-b",
+    "standard": 2,
+    "assist": 0,
+    "minTransferMinutes": 8,
+    "maxTransferMinutes": 16,
+    "submittedAt": "2027-03-03T08:03:00Z"
+  },
+  {
+    "reservation": "BR-3",
+    "pair": "DUO-1",
+    "visitor": "visitor-c",
+    "standard": 1,
+    "assist": 1,
+    "minTransferMinutes": 8,
+    "maxTransferMinutes": 14,
+    "submittedAt": "2027-03-03T08:04:00Z"
+  }
+]

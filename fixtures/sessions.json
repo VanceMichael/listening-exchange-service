@@ -1,0 +1,68 @@
+[
+  {
+    "session": "A-10",
+    "pair": "DUO-1",
+    "venue": "hall-a",
+    "starts": "2027-03-03T10:30:00Z",
+    "ends": "2027-03-03T10:55:00Z",
+    "edition": "V10",
+    "track": "sideA-1",
+    "used": [
+      "TT-10",
+      "AMP-1"
+    ],
+    "compatible": [
+      "TT-12"
+    ],
+    "standardSeats": 3,
+    "assistSeats": 1
+  },
+  {
+    "session": "B-10",
+    "pair": "DUO-1",
+    "venue": "hall-b",
+    "starts": "2027-03-03T11:05:00Z",
+    "ends": "2027-03-03T11:25:00Z",
+    "edition": "V10",
+    "track": "sideA-1",
+    "used": [
+      "TT-12"
+    ],
+    "compatible": [
+      "TT-10"
+    ],
+    "standardSeats": 3,
+    "assistSeats": 1
+  },
+  {
+    "session": "B-20",
+    "pair": "DUO-2",
+    "venue": "hall-b",
+    "starts": "2027-03-03T10:20:00Z",
+    "ends": "2027-03-03T10:50:00Z",
+    "edition": "V10",
+    "track": "sideA-1",
+    "used": [
+      "TT-10"
+    ],
+    "compatible": [],
+    "standardSeats": 3,
+    "assistSeats": 1
+  },
+  {
+    "session": "A-20",
+    "pair": "DUO-2",
+    "venue": "hall-a",
+    "starts": "2027-03-03T11:00:00Z",
+    "ends": "2027-03-03T11:30:00Z",
+    "edition": "V10",
+    "track": "sideA-1",
+    "used": [
+      "TT-10",
+      "AMP-1"
+    ],
+    "compatible": [],
+    "standardSeats": 3,
+    "assistSeats": 1
+  }
+]
